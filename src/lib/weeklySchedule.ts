@@ -28,11 +28,7 @@ export interface DaySchedule {
 
 export const weeklySchedule: Record<string, DaySchedule> = {
   Senin: {
-    subuh: {
-      utama: "Nashrullah",
-      badal: "Tedi Koswara",
-      muadzin: "Surya Andalas",
-    },
+    subuh: { utama: "Nashrullah", badal: "Tedi Koswara", muadzin: "Surya Andalas", },
     dzuhur: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rusman" },
     ashar: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Ibra" },
     maghrib: { utama: "Galuh Yogaswara", badal: "Tedi Koswara", muadzin: "Surya Andalas", },
@@ -40,38 +36,38 @@ export const weeklySchedule: Record<string, DaySchedule> = {
   },
   Selasa: {
     subuh: { utama: "Syakir Abdullah", badal: "Kanda Putra", muadzin: "Ardanel", },
-    dzuhur: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Rusman" },
-    ashar: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Icam" },
-    maghrib: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Ardanel", },
-    isya: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Ardanel" },
+    dzuhur: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Rusman" },
+    ashar: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Icam" },
+    maghrib: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Ardanel", },
+    isya: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Ardanel" },
   },
   Rabu: {
     subuh: { utama: "Nashrullah", badal: "Tedi Koswara", muadzin: "Nuryaman" },
-    dzuhur: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Rusman" },
-    ashar: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Rafki" },
-    maghrib: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Nuryaman", },
-    isya: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Nuryaman" },
+    dzuhur: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rusman" },
+    ashar: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rafki" },
+    maghrib: { utama: "Azan Saleh", badal: "Kanda Putra", muadzin: "Nuryaman", },
+    isya: { utama: "Azan Saleh", badal: "Kanda Putra", muadzin: "Nuryaman" },
   },
   Kamis: {
     subuh: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Kanda Putra", },
     dzuhur: { utama: "Azan Saleh ", badal: "Kanda Putra", muadzin: "Rusman" },
     ashar: { utama: "Azan Saleh ", badal: "Kanda Putra", muadzin: "Lukman" },
-    maghrib: { utama: "Azan Saleh ", badal: "Tedi Koswara", muadzin: "Azan Saleh", }, 
-    isya: { utama: "Azan Saleh ", badal: "Tedi Koswara", muadzin: "Kanda Putra", },
+    maghrib: { utama: "Azan Saleh ", badal: "Kanda Putra", muadzin: "Azan Saleh", }, 
+    isya: { utama: "Azan Saleh ", badal: "Kanda Putra", muadzin: "Kanda Putra", },
   },
   Jumat: {
     subuh: { utama: "Syakir Abdullah", badal: "Tedi Koswara", muadzin: "Azan Salaeh", },
     jumat: { khatib: "Syakir Abdullah", imam: "Sulchan", muadzin: "Muadzin Jumat", },
     ashar: { utama: "Tedi Koswara ", badal: "Azan Saleh", muadzin: "Satria" },
     maghrib: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Azan Saleh", },
-    isya: { utama: "Galuh Yogaswara", badal: "Kanda Putra", muadzin: "Azan Saleh" },
+    isya: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Azan Saleh" },
   },
   Sabtu: {
     subuh: { utama: "Kanda Putra", badal: "Tedi Koswara ", muadzin: "Tedi Koswara", },
     dzuhur: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Remaja " },
     ashar: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Reza" },
     maghrib: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
-    isya: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
+    isya: { utama: "Galuh Yogaswara", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
   },
   Minggu: {
     subuh: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Remaja", },
