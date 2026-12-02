@@ -43,10 +43,10 @@ export const weeklySchedule: Record<string, DaySchedule> = {
   },
   Rabu: {
     subuh: { utama: "Nashrullah", badal: "Tedi Koswara", muadzin: "Nuryaman" },
-    dzuhur: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rusman" },
-    ashar: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rafki" },
-    maghrib: { utama: "Azan Saleh", badal: "Kanda Putra", muadzin: "Nuryaman", },
-    isya: { utama: "Azan Saleh", badal: "Kanda Putra", muadzin: "Nuryaman" },
+    dzuhur: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Rusman" },
+    ashar: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Rafki" },
+    maghrib: { utama: "Kanda putra", badal: "Azan Saleh", muadzin: "Nuryaman", },
+    isya: { utama: "Kanda putra", badal: "Azan Saleh", muadzin: "Nuryaman" },
   },
   Kamis: {
     subuh: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Kanda Putra", },
