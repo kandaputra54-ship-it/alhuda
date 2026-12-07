@@ -60,14 +60,14 @@ export const weeklySchedule: Record<string, DaySchedule> = {
     jumat: { khatib: "Dr.H.Sudirman Tamim", imam: "Sulchan", muadzin: "Muadzin Jumat", },
     ashar: { utama: "Tedi Koswara ", badal: "Azan Saleh", muadzin: "Satria" },
     maghrib: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Azan Saleh", },
-    isya: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Azan Saleh" },
+    isya: { utama: "Galuh Yogaswara", badal: "Kanda Putra", muadzin: "Azan Saleh" },
   },
   Sabtu: {
     subuh: { utama: "Kanda Putra", badal: "Tedi Koswara ", muadzin: "Tedi Koswara", },
     dzuhur: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Remaja " },
     ashar: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Reza" },
     maghrib: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
-    isya: { utama: "Galuh Yogaswara", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
+    isya: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Tedi Koswara", },
   },
   Minggu: {
     subuh: { utama: "Syakir Abdullah", badal: "Azan Saleh", muadzin: "Remaja", },
