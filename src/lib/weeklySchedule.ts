@@ -29,17 +29,17 @@ export interface DaySchedule {
 export const weeklySchedule: Record<string, DaySchedule> = {
   Senin: {
     subuh: { utama: "Nashrullah", badal: "Tedi Koswara", muadzin: "Surya Andalas", },
-    dzuhur: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Rusman" },
-    ashar: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Ibra" },
-    maghrib: { utama: "Galuh Yogaswara", badal: "Tedi Koswara", muadzin: "Surya Andalas", },
-    isya: { utama: "Tedi Koswara", badal: "Azan Saleh", muadzin: "Surya Andalas", },
+    dzuhur: { utama: "Kanda Putra ", badal: "Azan Saleh", muadzin: "Rusman" },
+    ashar: { utama: "Kanda Putra ", badal: "Azan Saleh", muadzin: "Ibra" },
+    maghrib: { utama: "Kanda Putra ", badal: "Tedi Koswara", muadzin: "Surya Andalas", },
+    isya: { utama: "Kanda Putra", badal: "Azan Saleh", muadzin: "Surya Andalas", },
   },
   Selasa: {
     subuh: { utama: "Syakir Abdullah", badal: "Kanda Putra", muadzin: "Ardanel", },
-    dzuhur: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Rusman" },
-    ashar: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Icam" },
-    maghrib: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Ardanel", },
-    isya: { utama: "Kanda Putra", badal: "Tedi Koswara", muadzin: "Ardanel" },
+    dzuhur: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Rusman" },
+    ashar: { utama: "Tedi Koswara", badal: "Kanda Putra", muadzin: "Icam" },
+    maghrib: { utama: "Galuh Yogaswara", badal: "Kanda Putra", muadzin: "Ardanel", },
+    isya: { utama: "Tedi Koswara", badal: "Kanda Putra ", muadzin: "Ardanel" },
   },
   Rabu: {
     subuh: { utama: "Nashrullah", badal: "Tedi Koswara", muadzin: "Nuryaman" },
